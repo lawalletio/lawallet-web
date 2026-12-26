@@ -20,7 +20,6 @@ export const lightningAddresses = [
   'pay.bbw.sv',
   'bitnob.com',
   'lifpay.me',
-  'ln.tips',
   'sudonym.app',
   'zbd.gg',
 ];
